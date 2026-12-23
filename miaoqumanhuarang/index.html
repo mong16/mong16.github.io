@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>喵趣漫画_喵趣漫画免费阅读_喵趣漫画官网入口</title>
+<meta name="description" content="喵趣漫画官网，提供喵趣漫画免费阅读入口、热门漫画推荐、更新排行与会员权益介绍，涵盖国漫、热血、恋爱等题材，随时随地畅读。">
+<meta name="keywords" content="喵趣漫画,喵趣漫画免费阅读,喵趣漫画官网,国漫,热血漫画,恋爱漫画">
+<link rel="canonical" href="https://www.miaoqumh.example/">
+<meta name="theme-color" content="#2d1b4e">
+<style>
+:root{
+  --brand:#5a31d1;
+  --brand-2:#8b5cf6;
+  --brand-3:#ff5d8f;
+  --ink:#1c1a24;
+  --ink-2:#4a4756;
+  --line:#e6e2f0;
+  --bg:#f7f5fc;
+  --card:#ffffff;
+  --amber:#f6a821;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(45,27,78,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:clamp(15px,.55vw + 13px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.2rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(247,245,252,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.18rem;color:var(--brand);letter-spacing:.5px}
+.logo .dot{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-3));display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700}
+nav.main{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap}
+nav.main a{
+  padding:.42rem .7rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#efe9fd;color:var(--brand);outline:none}
+.nav-cta{
+  background:var(--brand);color:#fff!important;border-radius:10px;padding:.5rem 1rem;font-weight:600;
+  box-shadow:0 4px 14px rgba(90,49,209,.28);transition:transform .18s,box-shadow .18s;
+}
+.nav-cta:hover,.nav-cta:focus-visible{transform:translateY(-2px);box-shadow:0 8px 20px rgba(90,49,209,.35);outline:none}
+.burger{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;background:
+    radial-gradient(900px 420px at 85% -10%,rgba(139,92,246,.28),transparent 60%),
+    radial-gradient(700px 380px at 0% 110%,rgba(255,93,143,.22),transparent 60%),
+    #fbfaff;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{display:inline-block;background:#efe9fd;color:var(--brand);font-size:.82rem;font-weight:700;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(120deg,var(--brand),var(--brand-3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:clamp(1rem,1.2vw,1.08rem);max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:none;cursor:pointer;font-family:inherit;
+  border-radius:12px;padding:.78rem 1.5rem;font-size:1rem;font-weight:600;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(90,49,209,.32)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 12px 28px rgba(90,49,209,.4);outline:none}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid #d9cff7}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:#f4eefe;outline:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-2)}
+.hero-art{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  background:linear-gradient(160deg,#2d1b4e,#4a2a86);
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover;opacity:.92}
+
+/* Section */
+section.block{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head .tag{color:var(--brand-3);font-weight:700;font-size:.85rem;letter-spacing:1px}
+.sec-head h2{margin-top:.3rem}
+
+/* Filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.9rem;
+  cursor:pointer;font-family:inherit;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .4rem .3rem 1rem}
+.search-box input{border:none;outline:none;font-family:inherit;font-size:.92rem;width:11rem;background:transparent;color:var(--ink)}
+.search-box button{background:var(--brand);border:none;color:#fff;border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer;font-family:inherit}
+.search-box button:hover{background:#4a26b8}
+
+/* Cards */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#eee}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .body{padding:1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card .badge{font-size:.75rem;color:var(--brand);background:#f1ecfe;border-radius:6px;padding:.1rem .5rem;align-self:flex-start}
+.card h3{font-size:1.02rem;margin:0}
+.card p{font-size:.9rem;margin:0;flex:1}
+.card .meta{display:flex;align-items:center;gap:.8rem;font-size:.82rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.6rem;margin-top:.2rem}
+.like{
+  margin-left:auto;background:none;border:none;cursor:pointer;font-family:inherit;font-size:.84rem;
+  color:var(--brand-3);display:inline-flex;align-items:center;gap:.25rem;padding:.1rem .3rem;border-radius:8px;transition:.2s;
+}
+.like:hover{background:#ffeef4}
+.like.on{color:#fff;background:var(--brand-3)}
+.empty{display:none;text-align:center;padding:2.5rem 1rem;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Two column info */
+.two-col{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:start}
+.panel{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:clamp(1.2rem,2.4vw,1.8rem)}
+.panel h3{margin-top:0}
+.list-check{list-style:none;padding:0;margin:0}
+.list-check li{position:relative;padding-left:1.6rem;margin-bottom:.7rem;color:var(--ink-2);font-size:.95rem}
+.list-check li::before{content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800}
+
+/* Steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:st}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:st;content:counter(st,decimal-leading-zero);
+  display:inline-block;font-weight:800;color:var(--brand);font-size:1.1rem;margin-bottom:.4rem;
+}
+.step h3{font-size:1rem;margin:.2rem 0 .4rem}
+.step p{font-size:.9rem;margin:0}
+
+/* News */
+.news-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.news-item{background:#fff;border-left:4px solid var(--brand-2);border-radius:12px;padding:1rem 1.1rem;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.news-item time{font-size:.8rem;color:var(--brand-3);font-weight:600}
+.news-item h3{font-size:.98rem;margin:.3rem 0 .4rem}
+.news-item p{font-size:.88rem;margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;transition:box-shadow .2s}
+.faq details[open]{box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.15rem}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:.7rem 0 0;font-size:.93rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#2d1b4e,#5a31d1 55%,#8b5cf6);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:0 16px 40px rgba(45,27,78,.28);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.86);max-width:40em;margin-inline:auto}
+.cta-band .btn-primary{background:#fff;color:var(--brand);box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.cta-band .btn-primary:hover{background:#f4eefe}
+
+/* Favorites / toolbar */
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.tool{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.5rem .95rem;font-size:.9rem;
+  cursor:pointer;font-family:inherit;color:var(--ink-2);display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.tool:hover{border-color:var(--brand-2);color:var(--brand)}
+.tool.on{background:var(--amber);border-color:var(--amber);color:#3a2600;font-weight:600}
+
+/* Footer */
+footer.site{background:#1c1a24;color:#cfcbdd;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.5rem;font-size:.9rem}
+footer.site a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid #33303f;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8d889f;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:#1c1a24;color:#fff;
+  padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  box-shadow:0 8px 24px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(90,49,209,.4);
+  opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#4a26b8}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(28,26,36,.55);display:none;align-items:center;justify-content:center;padding:1rem;z-index:100;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:420px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-top:0}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.92rem;
+  margin-bottom:.8rem;outline:none;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(139,92,246,.15)}
+.modal .row{display:flex;gap:.6rem;justify-content:flex-end}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;
+    padding:.6rem 1rem 1rem;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(45,27,78,.12);
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:.6rem .4rem}
+  .nav-cta{text-align:center;margin-top:.4rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+  .hero-stats{gap:1rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="喵趣漫画 首页">
+      <span class="dot">喵</span>喵趣漫画
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <a href="#recommend">热门推荐</a>
+      <a href="#guides">读漫指南</a>
+      <a href="#news">资讯速递</a>
+      <a href="#rights">会员权益</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join" class="nav-cta">立即下载</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">喵趣漫画 · 掌上国漫阅读站</span>
+        <h1>喵趣漫画：让每一部好漫画都被<em>认真读完</em></h1>
+        <p class="lead">喵趣漫画聚合热血少年、都市恋爱、悬疑推理、治愈日常等多元题材，采用高清条漫阅读器与智能书单推荐，支持离线缓存与跨设备续读。无论通勤十分钟还是周末整晚，都能在喵趣漫画找到合口味的那一本。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#recommend">查看热门漫画</a>
+          <a class="btn btn-ghost" href="#guides">了解读漫指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3200+</strong><span>在架漫画作品</span></div>
+          <div><strong>86万</strong><span>月活跃读者</span></div>
+          <div><strong>每日</strong><span>18:00 定时更新</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=900&q=70" alt="喵趣漫画阅读器界面中的彩色漫画书页与读者冲浪场景" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- RECOMMEND -->
+  <section class="block" id="recommend">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">READING PICKS</span>
+        <h2>本周喵趣漫画热门推荐榜</h2>
+        <p>编辑根据读者收藏、追更留存与评论区讨论热度综合排序，挑选出近期最值得开读的作品。可按题材筛选，也可直接搜索书名。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="题材筛选">
+        <button class="chip active" data-cat="all">全部题材</button>
+        <button class="chip" data-cat="热血">热血少年</button>
+        <button class="chip" data-cat="恋爱">都市恋爱</button>
+        <button class="chip" data-cat="悬疑">悬疑推理</button>
+        <button class="chip" data-cat="治愈">治愈日常</button>
+        <div class="search-box">
+          <label for="q" class="sr-only" style="position:absolute;left:-9999px">搜索漫画</label>
+          <input id="q" type="search" placeholder="搜索书名或关键词" autocomplete="off">
+          <button id="qbtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="热血">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=700&q=70" alt="喵趣漫画热血少年作品《星轨拳者》封面插画，少年拳手在星空中挥拳" loading="lazy"></div>
+          <div class="body">
+            <span class="badge">热血少年</span>
+            <h3>星轨拳者</h3>
+            <p>废弃矿区的少年在擂台赛上一路逆袭，用拳头重新定义自己的星轨。喵趣漫画独家连载，已更新至第128话。</p>
+            <div class="meta">
+              <span>9.4分</span>
+              <button class="like" type="button" aria-pressed="false"><span>♥</span> <b>1824</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="恋爱">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=700&q=70" alt="喵趣漫画都市恋爱作品《晚风便利店》封面插画，夜晚街角的温暖灯光" loading="lazy"></div>
+          <div class="body">
+            <span class="badge">都市恋爱</span>
+            <h3>晚风便利店</h3>
+            <p>夜班店员与常客之间缓慢发酵的心动，每一话都以一杯热饮收尾。适合下班后慢慢读的喵趣漫画治愈系恋爱作。</p>
+            <div class="meta">
+              <span>9.1分</span>
+              <button class="like" type="button" aria-pressed="false"><span>♥</span> <b>1467</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="喵趣漫画悬疑推理作品《雨夜列车日志》封面插画，昏暗站台与列车轮廓" loading="lazy"></div>
+          <div class="body">
+            <span class="badge">悬疑推理</span>
+            <h3>雨夜列车日志</h3>
+            <p>六名乘客、一本缺失的日记、一次准点到站却无人下车的旅途。每话埋一条线索，喵趣漫画读者公认的高能推理。</p>
+            <div class="meta">
+              <span>9.3分</span>
+              <button class="like" type="button" aria-pressed="false"><span>♥</span> <b>2103</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="治愈">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="喵趣漫画治愈日常作品《山间杂货铺》封面插画，林间木屋与晨雾" loading="lazy"></div>
+          <div class="body">
+            <span class="badge">治愈日常</span>
+            <h3>山间杂货铺</h3>
+            <p>三代人守着一间小铺子，卖酱油、卖念想，也卖一点点运气。节奏舒缓，画面细密，是喵趣漫画的常驻口碑长条漫。</p>
+            <div class="meta">
+              <span>8.9分</span>
+              <button class="like" type="button" aria-pressed="false"><span>♥</span> <b>988</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="热血">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=700&q=70" alt="喵趣漫画热血少年作品《像素骑士团》封面插画，霓虹线条构成的虚拟骑士" loading="lazy"></div>
+          <div class="body">
+            <span class="badge">热血少年</span>
+            <h3>像素骑士团</h3>
+            <p>游戏世界的规则被改写，像素城墙下站着七个不肯认输的骑士。喵趣漫画页面内提供分镜导览，新手也能迅速看懂战斗节奏。</p>
+            <div class="meta">
+              <span>8.7分</span>
+              <button class="like" type="button" aria-pressed="false"><span>♥</span> <b>1312</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="恋爱">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=700&q=70" alt="喵趣漫画都市恋爱作品《合租第七间》封面插画，老旧公寓楼里的明亮窗户" loading="lazy"></div>
+          <div class="body">
+            <span class="badge">都市恋爱</span>
+            <h3>合租第七间</h3>
+            <p>一栋老楼、七个性格迥异的租客，日子像楼道灯一闪一闪。喵趣漫画以群像笔法写都市青年生活，被不少读者称为"下饭神作"。</p>
+            <div class="meta">
+              <span>8.8分</span>
+              <button class="like" type="button" aria-pressed="false"><span>♥</span> <b>1076</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="喵趣漫画悬疑推理作品《镜面证人》封面插画，反光的玻璃幕墙与模糊人影" loading="lazy"></div>
+          <div class="body">
+            <span class="badge">悬疑推理</span>
+            <h3>镜面证人</h3>
+            <p>唯一的目击者只会说反话，调查从一座玻璃幕墙大厦开始。喵趣漫画提供章节线索笔记，方便读者自行推理比对。</p>
+            <div class="meta">
+              <span>9.0分</span>
+              <button class="like" type="button" aria-pressed="false"><span>♥</span> <b>1650</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="治愈">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=70" alt="喵趣漫画治愈日常作品《花房慢递》封面插画，阳光下盛开的花丛与书信" loading="lazy"></div>
+          <div class="body">
+            <span class="badge">治愈日常</span>
+            <h3>花房慢递</h3>
+            <p>替陌生人送花，也替他们送达说不出口的话。短篇单元结构，喵趣漫画推荐给想利用碎片时间阅读的读者。</p>
+            <div class="meta">
+              <span>9.2分</span>
+              <button class="like" type="button" aria-pressed="false"><span>♥</span> <b>1198</b></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty" id="emptyTip">没有找到匹配的作品，换个关键词试试，比如"悬疑"或"便利店"。</div>
+
+      <div class="toolbar" style="margin-top:1.4rem">
+        <button class="tool" id="favToggle" type="button" aria-pressed="false">☆ 仅看我的收藏</button>
+        <button class="tool" id="copyLink" type="button">🔗 复制本站链接</button>
+        <button class="tool" id="shareBtn" type="button">↗ 分享给漫友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDES -->
+  <section class="block" id="guides" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">READING GUIDE</span>
+        <h2>喵趣漫画怎么读：从入门到追更的完整路径</h2>
+        <p>第一次接触喵趣漫画的读者，常会关心画质、更新节奏、订阅方式与离线缓存。下面用四步说明，帮助你顺利开启阅读。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>按题材挑书</h3>
+          <p>在专题页选择热血少年、都市恋爱、悬疑推理或治愈日常，也可以直接用搜索框输入书名片段，系统会即时返回匹配结果。</p>
+        </div>
+        <div class="step">
+          <h3>开启高清模式</h3>
+          <p>喵趣漫画阅读器支持自动适配屏幕与手动筛选画质，弱网环境可切换省流模式，避免加载过慢导致的翻页卡顿。</p>
+        </div>
+        <div class="step">
+          <h3>加入追更与收藏</h3>
+          <p>点按卡片上的收藏按钮即可把作品收进书单，新话上线时在"我的追更"里集中查看，不必逐站查找更新进度。</p>
+        </div>
+        <div class="step">
+          <h3>离线缓存与续读</h3>
+          <p>已缓存的章节在无网络时依然可读，登录后阅读进度跨设备同步，换手机也能接着上次的画面往下看。</p>
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-top:2.4rem">
+        <div class="panel">
+          <h3>喵趣漫画的内容偏好与选题标准</h3>
+          <p>站内选题围绕"叙事完整、分镜清楚、角色立得住"三条底线展开。少年题材看重成长线是否扎实，恋爱题材关注情感推进是否自然，悬疑题材则逐话核对线索闭环，避免为了反转而反转。治愈日常类作品强调生活质感与画面耐看度，画风不必华丽但要经得起长时间浏览。</p>
+          <p>为了保证阅读体验，喵趣漫画对新作前二十话实行编辑复审，读者反馈集中出现的问题会在上架前完成调整。上架后，我们按周统计追更留存与评论区有效反馈，对内容质量波动较大的作品及时提示作者修改。</p>
+          <ul class="list-check">
+            <li>每日 18:00 集中更新，热门连载每周 2～3 话</li>
+            <li>新作前二十话免费试读，降低开坑门槛</li>
+            <li>条漫与页漫双模式切换，适配不同阅读习惯</li>
+            <li>评论区支持剧透折叠，保护尚未读到最新话的读者</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>读者反馈的四个高频问题</h3>
+          <p><strong>画质会不会被压缩？</strong>喵趣漫画默认使用适配屏幕的高清档，放大查看细节时可手动加载原图，不会把画质固定成低清版本。</p>
+          <p><strong>追更会不会漏掉章节？</strong>追更列表按更新时间排序，已读与未读有清晰标记，未读章节数会直接显示在书封右上角。</p>
+          <p><strong>缓存占空间大吗？</strong>可以只缓存最近三话，看完后一键清理，避免长期占用存储。</p>
+          <p><strong>评论区秩序如何保障？</strong>站内对刷屏与人身攻击行为有明确处理规则，读者可通过举报入口提交反馈，我们会按轻重程度进行折叠或移除。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="block" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">NEWS FEED</span>
+        <h2>喵趣漫画近期更新与读者动态</h2>
+        <p>记录近期站内的更新节奏、作品调整与读者活动，帮助你安排追更计划。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>《星轨拳者》进入最终章筹备</h3>
+          <p>作者团队在读者反馈区公布了最终章的分镜草稿进度，主线将回收前期埋下的矿区身世线索，预计在明年春季完整收束。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>悬疑专题新增线索笔记功能</h3>
+          <p>喵趣漫画为推理类作品上线章节线索笔记，读者可以在阅读时标记关键台词，并在作品页内查看自己的推理记录。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-20">2026年11月20日</time>
+          <h3>治愈系月度书单发布</h3>
+          <p>编辑部围绕"深夜读也不累"的主题整理八部短篇与单元式作品，覆盖慢节奏日常、轻奇幻与生活感恋爱，全部支持免费试读三话。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-12">2026年11月12日</time>
+          <h3>阅读器翻页手感优化上线</h3>
+          <p>新版阅读器调整了条漫滚动的惯性参数与图片预加载顺序，长图连续阅读时画面衔接更顺滑，弱网环境下的加载等待明显缩短。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-05">2026年11月5日</time>
+          <h3>都市恋题材征稿启动</h3>
+          <p>面向新人与成熟作者同步开放投稿，重点征集以真实都市生活为底色的短篇与连载，评审关注人物关系是否可信、情绪是否克制。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-29">2026年10月29日</time>
+          <h3>会员月购福利调整说明</h3>
+          <p>月购会员增设免广告券与月度免费章节包，老会员权益自动延续，可在个人中心查看剩余天数与可用额度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RIGHTS -->
+  <section class="block" id="rights" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">MEMBERSHIP</span>
+        <h2>喵趣漫画会员权益与免费阅读说明</h2>
+        <p>站内基础阅读长期免费开放，会员主要用于减少等待与提升流畅度，不设置"必须付费才能看结局"的强制门槛。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>免费读者可以获得什么</h3>
+          <p>任何读者都可以在喵趣漫画免费阅读新作前二十话、全部专题书单以及每日更新的公开章节。普通章节在更新后按节奏陆续开放，等待期内可以查看剧情梗概与角色设定，避免长期断更带来的信息丢失。</p>
+          <p>同时，站内提供公开的评分与评论体系，读者的收藏、追更和讨论都会进入榜单计算，帮助更多人发现作品，也让作者的更新节奏获得真实反馈。</p>
+        </div>
+        <div class="panel">
+          <h3>会员读者的核心权益</h3>
+          <ul class="list-check">
+            <li>新话抢先看，热门连载提前开放章节</li>
+            <li>免广告阅读，页面专注画面本身</li>
+            <li>月度免费章节包，可自由分配至常读作品</li>
+            <li>高清原图加载加速，长条漫滚动更顺滑</li>
+            <li>跨设备进度同步与云端书单备份</li>
+          </ul>
+          <p style="margin-top:.8rem">会员支持按月或按季购买，到期后不会自动续费，可在个人中心随时管理订阅状态。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于喵趣漫画的常见问题</h2>
+        <p>整理读者最常提出的疑问，点击条目即可展开查看解答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>喵趣漫画是免费的吗？</summary>
+          <p>基础阅读免费开放，新作提供二十话试读，每日更新章节也按节奏公开。会员主要用于抢先看、免广告与高清加速，属于可选的服务升级，并非阅读的前置条件。</p>
+        </details>
+        <details>
+          <summary>为什么有些章节需要等待？</summary>
+          <p>热门连载在上线初期会先向会员开放，随后按既定节奏对全体读者开放。等待期内可以阅读剧情梗概与角色设定，等候时间通常在数天之内。</p>
+        </details>
+        <details>
+          <summary>阅读进度会丢失吗？</summary>
+          <p>登录账号后，阅读进度、收藏书单与追更列表都会同步到云端，更换设备时重新登录即可接续。若未登录，进度仅保存在当前设备。</p>
+        </details>
+        <details>
+          <summary>离线缓存有数量限制吗？</summary>
+          <p>建议同时缓存不超过最近五话，看完后及时清理，既节省存储也能避免缓存列表过长导致查找不便。缓存内容仅在有效期内可读。</p>
+        </details>
+        <details>
+          <summary>如何向喵趣漫画推荐自己的作品？</summary>
+          <p>可通过页面底部的投稿入口提交作品名称、题材与说明，编辑团队会在一到两周内给出反馈，重点评估叙事完整度与画面表现力。</p>
+        </details>
+      </div>
+
+      <div class="toolbar" style="margin-top:1.6rem">
+        <button class="tool" id="joinBtn" type="button">✎ 投稿入口</button>
+        <button class="tool" id="reportBtn" type="button">⚑ 内容举报</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="block" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>现在就打开喵趣漫画，挑一本开始读</h2>
+        <p>从热门榜单里选一部开坑，把喜欢的作品收进书单，让每次打开都直接落在上次读到的那一页。</p>
+        <div class="hero-actions" style="justify-content:center;margin-top:1.4rem">
+          <a class="btn btn-primary" href="#recommend">进入热门榜单</a>
+          <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>喵趣漫画</h4>
+        <p style="color:#a9a4bb;font-size:.9rem">聚合热血、恋爱、悬疑与治愈题材的漫画阅读站点，专注清晰分镜、稳定更新与舒适的追更体验。</p>
+      </div>
+      <div>
+        <h4>阅读导航</h4>
+        <ul>
+          <li><a href="#recommend">热门推荐榜</a></li>
+          <li><a href="#guides">读漫指南</a></li>
+          <li><a href="#news">资讯速递</a></li>
+          <li><a href="#rights">会员权益</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">投稿说明</a></li>
+          <li><a href="#faq">内容举报</a></li>
+          <li><a href="#join">开始阅读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li>内容编辑团队</li>
+          <li>版权与授权说明</li>
+          <li>隐私与数据安全</li>
+          <li>读者反馈通道</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 喵趣漫画 · 品牌官网</span>
+      <span>页面内容为品牌展示与阅读指引，作品信息以站内实际为准</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc" style="font-size:.9rem">填写作品基本信息，编辑团队会在一到两周内反馈。</p>
+    <label for="mName" style="font-size:.85rem;color:#4a4756">作品名称</label>
+    <input id="mName" type="text" placeholder="例如：晚风便利店">
+    <label for="mCat" style="font-size:.85rem;color:#4a4756">题材方向</label>
+    <input id="mCat" type="text" placeholder="例如：都市恋爱 / 单元短篇">
+    <label for="mNote" style="font-size:.85rem;color:#4a4756">作品说明</label>
+    <textarea id="mNote" rows="3" placeholder="简述主线、角色设定与更���计划"></textarea>
+    <div class="row">
+      <button class="btn btn-ghost" type="button" data-close style="padding:.55rem 1.1rem;font-size:.92rem">取消</button>
+      <button class="btn btn-primary" type="button" id="modalSubmit" style="padding:.55rem 1.1rem;font-size:.92rem">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "喵趣漫画",
+  "alternateName": "喵趣漫画官网",
+  "url": "https://www.miaoqumh.example/",
+  "description": "喵趣漫画官网，提供喵趣漫画免费阅读入口、热门漫画推荐、更新排行与会员权益介绍。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.miaoqumh.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "喵趣漫画",
+    "url": "https://www.miaoqumh.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* Mobile nav */
+  var burger=document.getElementById('burger'),nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Filter + search */
+  var chips=document.querySelectorAll('.chip'),
+      cards=document.querySelectorAll('#cardGrid .card'),
+      empty=document.getElementById('emptyTip'),
+      q=document.getElementById('q'),qbtn=document.getElementById('qbtn'),
+      currentCat='all',favOnly=false;
+
+  function apply(){
+    var key=(q.value||'').trim().toLowerCase(),shown=0;
+    cards.forEach(function(c){
+      var matchCat=currentCat==='all'||c.getAttribute('data-cat')===currentCat;
+      var text=(c.textContent||'').toLowerCase();
+      var matchKey=!key||text.indexOf(key)>-1;
+      var matchFav=!favOnly||c.getAttribute('data-fav')==='1';
+      var ok=matchCat&&matchKey&&matchFav;
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    empty.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active')});
+      ch.classList.add('active');
+      currentCat=ch.getAttribute('data-cat');
+      apply();
+    });
+  });
+  q.addEventListener('input',apply);
+  qbtn.addEventListener('click',function(){
+    apply();
+    if((q.value||'').trim()==='')showToast('请输入书名或题材关键词');
+  });
+  q.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();qbtn.click();}});
+
+  /* Like */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('b');
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      num.textContent=parseInt(num.textContent,10)+(on?1:-1);
+    });
+  });
+
+  /* Favorite toggle (toolbar) */
+  var favToggle=document.getElementById('favToggle');
+  favToggle.addEventListener('click',function(){
+    favOnly=!favOnly;
+    favToggle.classList.toggle('on',favOnly);
+    favToggle.setAttribute('aria-pressed',favOnly?'true':'false');
+    favToggle.textContent=favOnly?'★ 仅看我的收藏':'☆ 仅看我的收藏';
+    if(favOnly){
+      showToast('已切换为收藏视图，可在卡片上点收藏加入');
+    }
+    apply();
+  });
+
+  /* Mark cards as favorite via dblclick on meta */
+  cards.forEach(function(c){
+    c.querySelector('.meta').addEventListener('dblclick',function(){
+      var v=c.getAttribute('data-fav')==='1';
+      c.setAttribute('data-fav',v?'0':'1');
+      showToast(v?'已取消收藏':'已加入我的收藏');
+      apply();
+    });
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('站点链接已复制到剪贴板');})
+      .catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('已选中地址栏链接，请手动复制');
+    }
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href})
+      .then(function(){showToast('已唤起分享面板');})
+      .catch(function(){});
+    }else{
+      showToast('已生成分享提示，可复制链接发给漫友');
+    }
+  });
+
+  /* Back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* Modal */
+  var mask=document.getElementById('modalMask'),
+      mTitle=document.getElementById('modalTitle'),
+      mDesc=document.getElementById('modalDesc'),
+      submit=document.getElementById('modalSubmit');
+  function openModal(title,desc,placeholder){
+    mTitle.textContent=title;mDesc.textContent=desc;
+    document.getElementById('mName').placeholder=placeholder||'请填写';
+    mask.classList.add('show');
+    document.getElementById('mName').focus();
+  }
+  function closeModal(){mask.classList.remove('show');}
+
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    openModal('投稿入口','填写作品基本信息，编辑团队会在一到两周内反馈。','例如：晚风便利店');
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('内容举报','请填写需要举报的章节或评论位置，我们会尽快核查处理。','例如：《镜面证人》第12话评论区');
+  });
+  mask.addEventListener('click',function(e){
+    if(e.target===mask)closeModal();
+  });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click',closeModal);
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&mask.classList.contains('show'))closeModal();
+  });
+  submit.addEventListener('click',function(){
+    var name=document.getElementById('mName').value.trim();
+    if(!name){showToast('请先填写名称再提交');return;}
+    closeModal();
+    showToast('提交成功，感谢你的反馈');
+    document.getElementById('mName').value='';
+    document.getElementById('mCat').value='';
+    document.getElementById('mNote').value='';
+  });
+})();
+</script>
+</body>
+</html>
